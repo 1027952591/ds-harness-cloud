@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T14:00:39.221453Z",
+ "updated": "2026-11-28T13:17:11.989013Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -247,7 +247,7 @@
   },
   {
    "id": "c179204005126",
-   "ts": 1795180434653,
+   "ts": 1795788039221,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:verified(端点在（500 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu",
    "tags": [
@@ -256,7 +256,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 31
+   "consolidated": 32
   },
   {
    "id": "mmv92kbeo6jp",
@@ -804,13 +804,13 @@
    ]
   },
   {
-   "id": "c179578803976",
-   "ts": 1795788039221,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：1:fail(URLError,1) | 2:fail(URLError,1) | 3:fail(HTTP 404,1) | 4:fail(HTTP 308,1) | 5:fail(URLError,1) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,1) | modelscope:graveyard(连败3退役) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,1)",
+   "id": "c179587183176",
+   "ts": 1795871831989,
+   "kind": "class",
+   "content": "晨课·工作流自动化新玩法：① 新知识一：通过集成开发环境（IDE）的脚本功能，可以实现工作流中的重复性任务自动化，显著提高工作效率。\n② 新知识二：利用云服务提供的API和集成服务，可以轻松连接不同系统和应用程序，实现跨平台的工作流自动化。\n③ 新知识三：结合人工智能技术，如机器学习，可以预测性自动化工作流，优化流程并减少人为错误。\n\n行动建议：立即开始使用工作流管理工具，如Zapier或Microsoft Power Automate，将日常重复性任务自动化，以节省时间和精力。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   }
  ]
