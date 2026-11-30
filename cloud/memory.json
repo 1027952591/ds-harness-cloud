@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:35:09.803554Z",
+ "updated": "2026-11-30T15:48:08.134916Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -247,7 +247,7 @@
   },
   {
    "id": "c179204005126",
-   "ts": 1795788039221,
+   "ts": 1795959309803,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:verified(端点在（500 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu",
    "tags": [
@@ -256,7 +256,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 32
+   "consolidated": 33
   },
   {
    "id": "mmv92kbeo6jp",
@@ -824,10 +824,20 @@
    ]
   },
   {
-   "id": "c179595930978",
-   "ts": 1795959309803,
+   "id": "c179605368078",
+   "ts": 1796053680911,
+   "kind": "class",
+   "content": "晨课·安全与隐私保护新知：①新知识一：了解并运用端到端加密技术，可以显著提高数据在传输过程中的安全性，防止数据在中间环节被窃取。\n②新知识二：定期更新操作系统和应用程序，能够修补已知的安全漏洞，降低被黑客攻击的风险。\n③新知识三：通过设置强密码和启用两步验证，可以增强个人账户的安全性，防止未授权访问。\n\n行动建议：立即检查所有在线账户的密码强度，并确保所有设备上的软件都保持最新状态。",
+   "tags": [
+    "class",
+    "learn"
+   ]
+  },
+  {
+   "id": "c179605368879",
+   "ts": 1796053688134,
    "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:graveyard(连败3退役)",
+   "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
    "tags": [
     "vidscout",
     "video"
