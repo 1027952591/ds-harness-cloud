@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:10:47.951734Z",
+ "updated": "2026-12-01T22:52:36.131898Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,16 +108,16 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1793505709974,
+   "ts": 1796159447951,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
     "daily",
     "情报"
    ],
-   "w": 2.3,
+   "w": 3.0,
    "hit": 0,
-   "consolidated": 1
+   "consolidated": 2
   },
   {
    "id": "mmv6p133o3by",
@@ -672,7 +672,7 @@
   },
   {
    "id": "c179483378563",
-   "ts": 1795701749012,
+   "ts": 1796053688134,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | modelscope:fail(HTTP 400,1) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
    "tags": [
@@ -681,7 +681,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 6
+   "consolidated": 7
   },
   {
    "id": "c179492275464",
@@ -834,23 +834,23 @@
    ]
   },
   {
-   "id": "c179605368879",
-   "ts": 1796053688134,
+   "id": "c179616555079",
+   "ts": 1796165550991,
+   "kind": "class",
+   "content": "晨课·视频源雷达巡天复盘：读 cloud/vid_scout.json 战果，研究免费视频 API 生态（新平台限免公测/开源：① 新知识一：视频源雷达巡天复盘通过读取cloud/vid_scout.json文件，可以分析免费视频API生态的现状，包括新平台限免公测、开源权重托管免费推理以及新户赠额等优惠策略。\n② 新知识二：文生视频API是一种将文本内容转换为视频内容的API，其端点可以作为雷达情报站的数据源，为用户提供丰富的视频内容。\n③ 新知识三：将新发现的文生视频API端点提名进雷达情报站，有助于提高情报站的数据多样性和内容丰富度，提升用户的使用体验。\n\n行动建议：密切关注免费视频API生态的最新动态，定期更新cloud/vid_scout.json文件，及时将新发现的文生视频API端点提名进雷达情报站。",
+   "tags": [
+    "class",
+    "learn"
+   ]
+  },
+  {
+   "id": "c179616555680",
+   "ts": 1796165556131,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
    "tags": [
     "vidscout",
     "video"
-   ]
-  },
-  {
-   "id": "d1796159447951",
-   "ts": 1796159447951,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 54 个模型，清单全部按强度降序入库（最强在队首）",
-   "tags": [
-    "daily",
-    "情报"
    ]
   }
  ]

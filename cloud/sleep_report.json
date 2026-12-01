@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-30T15:47:56.603076Z",
+ "ts": "2026-12-01T22:52:24.277432Z",
  "job": "sleep-consolidation",
  "stats": {
   "mem": {
-   "merged": 1,
+   "merged": 2,
    "compressed": 0,
    "strengthened": 0,
    "faded": 0
