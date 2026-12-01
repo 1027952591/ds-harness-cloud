@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:48:08.134916Z",
+ "updated": "2026-12-01T21:10:47.951734Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -841,6 +841,16 @@
    "tags": [
     "vidscout",
     "video"
+   ]
+  },
+  {
+   "id": "d1796159447951",
+   "ts": 1796159447951,
+   "kind": "daily",
+   "content": "每日情报总结（2026-12-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 54 个模型，清单全部按强度降序入库（最强在队首）",
+   "tags": [
+    "daily",
+    "情报"
    ]
   }
  ]
