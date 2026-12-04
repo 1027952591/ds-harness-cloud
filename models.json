@@ -32,6 +32,7 @@
    "Qwen/Qwen3.5-397B-A17B",
    "Qwen/Qwen3.5-122B-A10B",
    "Qwen/Qwen3.5-35B-A3B",
+   "Qwen/Qwen4-35B-A3B",
    "opencompass/CompassJudger-1-32B-Instruct",
    "XGenerationLab/XiYanSQL-QwenCoder-32B-2412",
    "XGenerationLab/XiYanSQL-QwenCoder-32B-2504",
@@ -75,6 +76,7 @@
    "liquid/lfm-3-1.7b:free",
    "~recursive/flint-latest:free",
    "scaledown/toolcall:free",
+   "particle-ai/particle-1:free",
    "nvidia/nemotron-3.5-super-vl:free",
    "nvidia/nemotron-3.5-lightning:free",
    "google/lyria-3-clip-preview",
@@ -98,7 +100,7 @@
   },
   "modelscope": {
    "ok": 1,
-   "n": 37,
+   "n": 38,
    "status": 200
   },
   "siliconflow": {
@@ -109,7 +111,7 @@
   },
   "openrouter": {
    "ok": 1,
-   "n": 14,
+   "n": 15,
    "status": 200
   },
   "groq": {
@@ -222,5 +224,5 @@
   "directive4": "App 端所有动作必须强制自动与云端全层全天候联动同步：双端漏洞体检一经 App 端触发，云端全层必须同步自动触发同拍自检",
   "strongest_first": true
  },
- "updated": "2026-12-03T02:24:08.008826Z"
+ "updated": "2026-12-04T04:21:40.135341Z"
 }
