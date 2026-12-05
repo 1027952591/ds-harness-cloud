@@ -28,8 +28,8 @@
    "style": "openai-video",
    "ep": "https://api-inference.modelscope.cn/v1/videos/generations",
    "note": "魔搭开源托管（基础源·开源权重免费推理窗口多）",
-   "fails": 3,
-   "status": "graveyard",
+   "fails": 1,
+   "status": "candidate",
    "retired_at": "2026-11-27T14:00:37.644141Z"
   },
   "google": {
@@ -121,8 +121,8 @@
    "retired_at": "2026-11-29T13:35:05.458541Z"
   }
  },
- "updated": "2026-12-04T05:22:42.921606Z",
- "scan": "aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
+ "updated": "2026-12-05T13:30:30.758820Z",
+ "scan": "aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | modelscope:fail(HTTP 400,1) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
  "verified_chain": [
   "zhipu",
   "siliconflow",
