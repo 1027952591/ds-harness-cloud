@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:58:44.168518Z",
+ "updated": "2026-12-06T13:43:41.718329Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1796472088439,
+   "ts": 1796558324168,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 5
+   "consolidated": 6
   },
   {
    "id": "mmv6p133o3by",
@@ -874,13 +874,23 @@
    ]
   },
   {
-   "id": "d1796558324168",
-   "ts": 1796558324168,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-06）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 55 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c179656461183",
+   "ts": 1796564611099,
+   "kind": "class",
+   "content": "晨课·记忆巩固与联想检索的科学：①新知识一：通过将新信息与已知信息建立联系，即联想记忆，可以显著提高记忆的巩固效果。\n②新知识二：重复练习和间隔重复是记忆巩固的有效策略，能够帮助大脑在适当的时间点复习信息，增强记忆。\n③新知识三：使用图像、故事或类比等记忆宫殿技巧，可以将复杂信息转化为易于检索和回忆的框架。\n\n行动建议：每日利用间隔重复的方法复习前一天学习的内容，并尝试将新知识与你熟悉的事物或情境建立联系，以增强记忆效果。",
    "tags": [
-    "daily",
-    "情报"
+    "class",
+    "learn"
+   ]
+  },
+  {
+   "id": "c179656462184",
+   "ts": 1796564621718,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：1:fail(URLError,1) | 2:fail(URLError,1) | 3:fail(HTTP 404,1) | 4:fail(HTTP 308,1) | 5:fail(URLError,1) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,1) | modelscope:fail(HTTP 400,2) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,1)",
+   "tags": [
+    "vidscout",
+    "video"
    ]
   }
  ]
