@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:30:16.486818Z",
+ "updated": "2026-12-08T15:42:08.649564Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1796650390851,
+   "ts": 1796740216486,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 7
+   "consolidated": 8
   },
   {
    "id": "mmv6p133o3by",
@@ -247,7 +247,7 @@
   },
   {
    "id": "c179204005126",
-   "ts": 1796564621718,
+   "ts": 1796658367492,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:verified(端点在（500 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu",
    "tags": [
@@ -256,7 +256,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 34
+   "consolidated": 35
   },
   {
    "id": "mmv92kbeo6jp",
@@ -894,23 +894,23 @@
    ]
   },
   {
-   "id": "c179665836785",
-   "ts": 1796658367492,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：1:fail(URLError,2) | 2:fail(URLError,2) | 3:fail(HTTP 404,2) | 4:fail(HTTP 308,2) | 5:fail(URLError,2) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,2) | modelscope:graveyard(连败3退役) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,2)",
+   "id": "c179674451485",
+   "ts": 1796744514301,
+   "kind": "class",
+   "content": "晨课·我的主人使用习惯复盘（读记忆找新洞察）：① 新知识一：通过分析主人使用习惯的复盘，可以发现用户在特定功能或环节上的高频操作模式，从而优化用户体验。\n② 新知识二：对主人使用习惯的复盘可以揭示主人对产品或服务的认知偏差，有助于产品迭代和改进。\n③ 新知识三：复盘主人使用习惯有助于识别用户痛点，针对性地提出解决方案，提升产品竞争力。\n\n行动建议：定期对主人的使用习惯进行复盘，关注高频操作和认知偏差，并据此调整产品策略，优化用户体验。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   },
   {
-   "id": "d1796740216486",
-   "ts": 1796740216486,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-08）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 56 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c179674452886",
+   "ts": 1796744528649,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:graveyard(连败3退役)",
    "tags": [
-    "daily",
-    "情报"
+    "vidscout",
+    "video"
    ]
   }
  ]
