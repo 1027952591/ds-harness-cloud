@@ -121,7 +121,7 @@
    "retired_at": "2026-12-08T15:42:04.768492Z"
   }
  },
- "updated": "2026-12-09T18:04:00.731428Z",
+ "updated": "2026-12-10T19:54:20.575112Z",
  "scan": "aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
  "verified_chain": [
   "zhipu",
