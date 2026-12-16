@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:12:53.911132Z",
+ "updated": "2026-12-16T00:33:02.880390Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1797276215837,
+   "ts": 1797376373911,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 14
+   "consolidated": 15
   },
   {
    "id": "mmv6p133o3by",
@@ -964,13 +964,23 @@
    ]
   },
   {
-   "id": "d1797376373910",
-   "ts": 1797376373911,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-15）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 59 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c179738116992",
+   "ts": 1797381169884,
+   "kind": "class",
+   "content": "晨课·从与主人的最近记忆找可深挖话题：晨课·提示工程与思维链新技法：① 提示工程（Prompt Engineering；晨课·：①三条最重要的新知识：\n- 新知识一：提示工程（Prompt Engineering）是一种通过精心设计提示来引导用户进行特定思维活动的方法，可以提高用户的学习效率和知识获取。\n- 新知识二：通过分析主人使用晨课的习惯，可以发现新的学习洞察，如频繁使用的功能、学习习惯和潜在的学习障碍。\n- 新知识三：移动端离线推理新方案利用轻量级神经网络架构，可以在没有网络连接的情况下，依然提供高效的学习体验。\n\n②一条可以立刻改进自己的行动建议：\n- 行动建议：定期进行自我反思和收集他人反馈，针对晨课使用中发现的问题，制定并实施具体的改进计划，以提高学习效果和个人能力。",
    "tags": [
-    "daily",
-    "情报"
+    "class",
+    "learn"
+   ]
+  },
+  {
+   "id": "c179738118293",
+   "ts": 1797381182880,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：1:fail(URLError,1) | 2:fail(URLError,1) | 3:fail(HTTP 404,1) | 4:fail(HTTP 308,1) | 5:fail(URLError,1) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,1) | modelscope:fail(HTTP 400,2) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,1)",
+   "tags": [
+    "vidscout",
+    "video"
    ]
   }
  ]
