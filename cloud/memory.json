@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:40:05.652361Z",
+ "updated": "2026-12-18T10:39:51.553660Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1797501340698,
+   "ts": 1797586805652,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 17
+   "consolidated": 18
   },
   {
    "id": "mmv6p133o3by",
@@ -247,7 +247,7 @@
   },
   {
    "id": "c179204005126",
-   "ts": 1797434977334,
+   "ts": 1797505515717,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:verified(端点在（500 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu",
    "tags": [
@@ -256,7 +256,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 38
+   "consolidated": 39
   },
   {
    "id": "mmv92kbeo6jp",
@@ -994,23 +994,23 @@
    ]
   },
   {
-   "id": "c179750551595",
-   "ts": 1797505515717,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:graveyard(连败3退役)",
+   "id": "c179759038495",
+   "ts": 1797590384794,
+   "kind": "class",
+   "content": "晨课·开源推理模型能力对比新知：① 新知识一：开源推理模型在性能上存在显著差异，不同模型在特定任务上的表现优劣各异。\n② 新知识二：开源推理模型在效率上存在差异，部分模型在推理速度上具有明显优势。\n③ 新知识三：开源推理模型在易用性上存在差异，部分模型提供了更便捷的部署和使用方式。\n\n行动建议：针对特定应用场景，对比分析不同开源推理模型的性能、效率和易用性，选择最适合的模型进行部署和应用。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   },
   {
-   "id": "d1797586805652",
-   "ts": 1797586805652,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-18）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 60 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c179759039196",
+   "ts": 1797590391553,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
    "tags": [
-    "daily",
-    "情报"
+    "vidscout",
+    "video"
    ]
   }
  ]
