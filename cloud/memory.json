@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:27:22.474063Z",
+ "updated": "2026-12-24T11:43:56.163953Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1798020519879,
+   "ts": 1798108042474,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 23
+   "consolidated": 24
   },
   {
    "id": "mmv6p133o3by",
@@ -672,7 +672,7 @@
   },
   {
    "id": "c179483378563",
-   "ts": 1797940191013,
+   "ts": 1798025972433,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | modelscope:fail(HTTP 400,1) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
    "tags": [
@@ -681,7 +681,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 20
+   "consolidated": 21
   },
   {
    "id": "c179492275464",
@@ -1054,23 +1054,23 @@
    ]
   },
   {
-   "id": "c1798025972101",
-   "ts": 1798025972433,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
+   "id": "c1798112619101",
+   "ts": 1798112619641,
+   "kind": "class",
+   "content": "晨课·移动端离线推理新方案：①移动端离线推理新方案利用了边缘计算技术，将推理任务分散到更靠近数据源的设备上，从而显著减少数据传输延迟和网络带宽消耗。\n②通过使用轻量级神经网络模型和优化算法，新方案能在移动端设备上实现高性能的离线推理，同时降低能耗。\n③新方案通常采用本地加密存储和安全的计算模块，确保移动端离线推理的数据和隐私安全。\n\n行动建议：将轻量级模型与本地优化算法相结合，用于现有移动应用中的图像识别功能，以提高离线操作效率。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   },
   {
-   "id": "d1798108042473",
-   "ts": 1798108042474,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-24）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 61 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c1798112636102",
+   "ts": 1798112636163,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：1:fail(URLError,1) | 2:fail(URLError,1) | 3:fail(HTTP 404,1) | 4:fail(HTTP 308,1) | 5:fail(URLError,1) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,1) | modelscope:fail(HTTP 400,1) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,1)",
    "tags": [
-    "daily",
-    "情报"
+    "vidscout",
+    "video"
    ]
   }
  ]
