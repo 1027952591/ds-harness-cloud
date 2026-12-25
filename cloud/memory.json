@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:39:02.505691Z",
+ "updated": "2026-12-25T11:39:48.466446Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1798108042474,
+   "ts": 1798195142505,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 24
+   "consolidated": 25
   },
   {
    "id": "mmv6p133o3by",
@@ -247,7 +247,7 @@
   },
   {
    "id": "c179204005126",
-   "ts": 1797505515717,
+   "ts": 1798112636163,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:verified(端点在（500 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu",
    "tags": [
@@ -256,7 +256,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 39
+   "consolidated": 40
   },
   {
    "id": "mmv92kbeo6jp",
@@ -1064,23 +1064,23 @@
    ]
   },
   {
-   "id": "c1798112636102",
-   "ts": 1798112636163,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：1:fail(URLError,1) | 2:fail(URLError,1) | 3:fail(HTTP 404,1) | 4:fail(HTTP 308,1) | 5:fail(URLError,1) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,1) | modelscope:fail(HTTP 400,1) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,1)",
+   "id": "c1798198774102",
+   "ts": 1798198774445,
+   "kind": "class",
+   "content": "晨课·多模态理解最新免费源探查：① 多模态理解在免费源探查中的应用，首先需要掌握不同模态数据（如文本、图像、音频等）的特性和处理方法，以便更全面地提取信息。\n② 利用深度学习技术，如卷积神经网络（CNN）和循环神经网络（RNN），可以实现对多模态数据的有效融合，提高源探查的准确性和效率。\n③ 开发基于多模态理解的免费源探查工具，需关注数据标注、模型训练和评估等环节，确保工具的实用性和可靠性。\n\n行动建议：深入学习多模态数据处理技术，结合实际需求，尝试开发一款基于深度学习的免费源探查工具，并在实际应用中不断优化和改进。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   },
   {
-   "id": "d1798195142504",
-   "ts": 1798195142505,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-25）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 61 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c1798198788103",
+   "ts": 1798198788466,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：1:fail(URLError,2) | 2:fail(URLError,2) | 3:fail(HTTP 404,2) | 4:fail(HTTP 308,2) | 5:fail(URLError,2) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,2) | modelscope:fail(HTTP 400,2) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,2)",
    "tags": [
-    "daily",
-    "情报"
+    "vidscout",
+    "video"
    ]
   }
  ]
