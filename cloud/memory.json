@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:05:32.576872Z",
+ "updated": "2026-12-26T11:07:21.732984Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1798195142505,
+   "ts": 1798279532576,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 25
+   "consolidated": 26
   },
   {
    "id": "mmv6p133o3by",
@@ -247,7 +247,7 @@
   },
   {
    "id": "c179204005126",
-   "ts": 1798112636163,
+   "ts": 1798198788466,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:verified(端点在（500 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu",
    "tags": [
@@ -256,7 +256,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 40
+   "consolidated": 41
   },
   {
    "id": "mmv92kbeo6jp",
@@ -1074,23 +1074,23 @@
    ]
   },
   {
-   "id": "c1798198788103",
-   "ts": 1798198788466,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：1:fail(URLError,2) | 2:fail(URLError,2) | 3:fail(HTTP 404,2) | 4:fail(HTTP 308,2) | 5:fail(URLError,2) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,2) | modelscope:fail(HTTP 400,2) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,2)",
+   "id": "c1798283232103",
+   "ts": 1798283232153,
+   "kind": "class",
+   "content": "晨课·工作流自动化新玩法：① 新知识一：通过集成开发环境（IDE）的脚本功能，可以实现工作流中重复性任务的自动化，大幅提升工作效率。\n② 新知识二：利用云服务提供的流程自动化工具，可以跨平台和跨部门实现工作流的集成和优化，增强协作效率。\n③ 新知识三：结合人工智能技术，工作流自动化可以智能预测和优化流程，实现动态调整和自我优化。\n\n行动建议：立即评估自己日常工作中重复性最高的任务，选择一个最适合自动化的流程，利用现有的工作流自动化工具或编写简单的脚本进行测试和实施。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   },
   {
-   "id": "d1798279532576",
-   "ts": 1798279532576,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-26）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 61 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c1798283241104",
+   "ts": 1798283241732,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:graveyard(连败3退役) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:graveyard(连败3",
    "tags": [
-    "daily",
-    "情报"
+    "vidscout",
+    "video"
    ]
   }
  ]
