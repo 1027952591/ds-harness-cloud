@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:21:29.100100Z",
+ "updated": "2026-12-27T11:16:58.745198Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1798279532576,
+   "ts": 1798366889100,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 26
+   "consolidated": 27
   },
   {
    "id": "mmv6p133o3by",
@@ -247,7 +247,7 @@
   },
   {
    "id": "c179204005126",
-   "ts": 1798198788466,
+   "ts": 1798283241732,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:verified(端点在（500 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu",
    "tags": [
@@ -256,7 +256,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 41
+   "consolidated": 42
   },
   {
    "id": "mmv92kbeo6jp",
@@ -1084,23 +1084,23 @@
    ]
   },
   {
-   "id": "c1798283241104",
-   "ts": 1798283241732,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：1:graveyard(连败3退役) | 2:graveyard(连败3退役) | 3:graveyard(连败3退役) | 4:graveyard(连败3退役) | 5:graveyard(连败3退役) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:graveyard(连败3退役) | modelscope:graveyard(连败3退役) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:graveyard(连败3",
+   "id": "c1798370212104",
+   "ts": 1798370212171,
+   "kind": "class",
+   "content": "晨课·数字生命与陪伴设计：①数字生命与陪伴设计的新知识要点：\n- 新知识一：数字生命陪伴设计需关注情感交互的真实性和深度，以模拟人类情感反应，提升用户体验。\n- 新知识二：结合人工智能技术，数字生命陪伴设计应具备个性化学习与适应能力，实现深度互动与持续成长。\n- 新知识三：伦理道德在数字生命陪伴设计中至关重要，确保设计过程中尊重用户隐私、保护用户权益。\n\n②行动建议：\n- 改进自己的行动建议：深入研究用户需求，关注不同年龄段和背景人群的情感需求，通过数据分析与用户反馈，不断优化数字生命陪伴设计，提升用户满意度。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   },
   {
-   "id": "d1798366889099",
-   "ts": 1798366889100,
-   "kind": "daily",
-   "content": "每日情报总结（2026-12-27）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 61 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c1798370218105",
+   "ts": 1798370218745,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
    "tags": [
-    "daily",
-    "情报"
+    "vidscout",
+    "video"
    ]
   }
  ]
