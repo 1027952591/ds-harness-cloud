@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:27:32.850408Z",
+ "updated": "2027-01-02T11:37:47.836727Z",
  "memories": [
   {
    "id": "seed-m1",
@@ -108,7 +108,7 @@
   },
   {
    "id": "d1791893496513",
-   "ts": 1798801801708,
+   "ts": 1798885652850,
    "kind": "daily",
    "content": "每日情报总结（2026-11-01）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 11 个模型，清单全部按强度降序入库（最强在队首）",
    "tags": [
@@ -117,7 +117,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 32
+   "consolidated": 33
   },
   {
    "id": "mmv6p133o3by",
@@ -672,7 +672,7 @@
   },
   {
    "id": "c179483378563",
-   "ts": 1798720254253,
+   "ts": 1798808293583,
    "kind": "vidscout",
    "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | modelscope:fail(HTTP 400,1) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
    "tags": [
@@ -681,7 +681,7 @@
    ],
    "w": 3.0,
    "hit": 0,
-   "consolidated": 26
+   "consolidated": 27
   },
   {
    "id": "c179492275464",
@@ -1144,23 +1144,23 @@
    ]
   },
   {
-   "id": "c1798808293110",
-   "ts": 1798808293583,
-   "kind": "vidscout",
-   "content": "🎥 视频源雷达巡天：aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）)",
+   "id": "c1798889856110",
+   "ts": 1798889856591,
+   "kind": "class",
+   "content": "晨课·视频生成技术前沿进展：① 视频生成技术前沿进展中，生成对抗网络（GAN）技术取得了重大突破，能够实现高质量的图像和视频生成。\n② 人工智能驱动的视频生成算法正逐步实现实时化，为虚拟现实、增强现实等应用场景提供技术支持。\n③ 神经风格迁移技术使得视频生成更加多样化，能够将不同风格的艺术效果应用到视频中，提升视觉效果。 \n\n行动建议：关注并学习视频生成技术中的GAN、实时化生成算法和神经风格迁移等前沿技术，尝试将其应用到实际项目中，提升自身在视频制作领域的竞争力。",
    "tags": [
-    "vidscout",
-    "video"
+    "class",
+    "learn"
    ]
   },
   {
-   "id": "d1798885652850",
-   "ts": 1798885652850,
-   "kind": "daily",
-   "content": "每日情报总结（2027-01-02）：探查 11 源，成功 5 源（modelscope,nvidia,openrouter,pollinations,zhipu），新增淘汰停服 61 个模型，清单全部按强度降序入库（最强在队首）",
+   "id": "c1798889867111",
+   "ts": 1798889867836,
+   "kind": "vidscout",
+   "content": "🎥 视频源雷达巡天：1:fail(URLError,1) | 2:fail(URLError,1) | 3:fail(HTTP 404,1) | 4:fail(HTTP 308,1) | 5:fail(URLError,1) | aliyun:paused(端点在（401 鉴权/应用层拦截=存在）) | google:paused(端点在（400 鉴权/应用层拦截=存在）) | minimax:fail(,1) | modelscope:fail(HTTP 400,1) | siliconflow:paused(端点在（401 鉴权/应用层拦截=存在）) | zhipu:fail(HTTP 400,1)",
    "tags": [
-    "daily",
-    "情报"
+    "vidscout",
+    "video"
    ]
   }
  ]
